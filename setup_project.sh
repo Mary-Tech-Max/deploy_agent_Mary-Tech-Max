@@ -124,3 +124,17 @@ else
 fi
 
 echo "Setup complete."
+
+
+
+#APPLICATION DIRECTORY STRUCTURE
+if [ -f "${project_dir}/attendance_checker.py" ] \
+    && [ -d "${project_dir}/Helpers" ] \
+    && [ -f "${project_dir}/Helpers/assets.csv" ] \
+    && [ -f "${project_dir}/Helpers/config.json" ] \
+    && [ -d "${project_dir}/reports" ] \
+    && [ -f "${project_dir}/reports/reports.log" ]; then
+    echo "This is the valid directory structure"
+else
+    echo "Warning!! This is an invalid directory structure" >&2
+fi
