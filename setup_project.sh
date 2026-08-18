@@ -2,7 +2,7 @@
 #PROCESS MANAGEMENT
 interrupt_message() {
     echo ""
-    echo "Process interrupted..."
+    echo "Process was interrupted..."
     if [ -d "$project_dir" ]; then
         tar -czf "${project_dir}_archive.tar.gz" "$project_dir"
         echo "Created the archive ${project_dir}_archive.tar.gz for $project_dir"
