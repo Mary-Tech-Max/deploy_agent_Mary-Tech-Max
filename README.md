@@ -1,10 +1,19 @@
 # HOW TO RUN THE SCRIPT
 
 Run the script in the directory it is contained in. 
+```shell
+bash setup_project.sh
+```
 You will then be prompted the name of the project you would like to create.
-
+```shell
+Enter Project Name: 
+```
 Then ask you if you would like to update the thresholds in the Helpers/config.json, so if you answer yes it prompts you to enter the new warning threshold and then the new failure threshold.
-
+```shell
+Do you want to update the thresholds? (yes/no): yes
+Enter new warning threshold: 
+Enter new failure threshold: 
+```
 Then checks if python is installed. If it is installed, displays success it is installed, if not displays warning.
 
 Then checks if the structure is correct or not. If it is correct displays that the structure is valid, if otherwise then displays that the structure is invalid.
