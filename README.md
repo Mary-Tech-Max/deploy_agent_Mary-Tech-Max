@@ -24,5 +24,6 @@ Eventually we have a process management which traps an interruption during the p
 
 ![Project Preview](screen-recording-2026-08-20-004548_FUvgAvRj-ezgif.com-crop.gif)
 
-## Watch Video Below
+## Watch Videos Below
 https://github.com/Mary-Tech-Max/deploy_agent_Mary-Tech-Max/blob/main/Screen%20Recording%202026-08-20%20004548.mp4
+https://youtu.be/ieL9hdlhtXg?si=P20wivmGUNsXBZDp
